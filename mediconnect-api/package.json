@@ -1,0 +1,23 @@
+{
+  "name": "mediconnect-api",
+  "version": "1.0.0",
+  "description": "API REST para gerenciamento de médicos e especialidades - MediConnect",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:studio": "prisma studio"
+  },
+  "dependencies": {
+    "@prisma/client": "7.9.1",
+    "express": "^4.19.2",
+    "dotenv": "^16.4.5",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "prisma": "7.9.1"
+  }
+}
